@@ -1,0 +1,14 @@
+﻿Parameter,Value
+Hidden layers (branch & trunk),4
+Neurons per layer,50
+Output width (p),50
+Activation function,GELU
+Optimizer,Adam
+Learning rate,1e-3
+Training epochs,150
+Batch size,Full-batch
+Regularization λ_α,0.1
+Regularization λ_β,0.1
+Regularization λ_smooth,1e-5
+Picard iterations (K),7
+Total trainable parameters,"~180,000"

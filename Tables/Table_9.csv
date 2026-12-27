@@ -1,0 +1,4 @@
+﻿Metric,Value
+Convergence rate,60% (6/10 runs)
+Mean error (converged),3.20e-3
+Mean error (diverged),> 1e-1
